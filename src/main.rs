@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! absvolume — audio volume channel manager.
 //!
 //! Commands:

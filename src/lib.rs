@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-absvolume: audio volume model.
 //!
 //! Real implementation: mixer, levels, and validation.
