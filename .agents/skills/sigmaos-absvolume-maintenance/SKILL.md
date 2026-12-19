@@ -1,6 +1,6 @@
 ---
 name: sigmaos-absvolume-maintenance
-description: Maintain SigmaOS-absvolume (system): Audio volume manager with channels, levels, and mixer control
+description: "Maintain SigmaOS-absvolume (system): Audio volume manager with channels, levels, and mixer control"
 ---
 
 # SigmaOS-absvolume Maintenance & Parity Skill
