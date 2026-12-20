@@ -1,4 +1,4 @@
-# AGENTS.md — SigmaOS-absvolume
+# AGENTS.md — SigmaOS-absvolumevolume
 
 ## Build & Test
 
