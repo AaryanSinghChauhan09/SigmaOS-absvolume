@@ -4,7 +4,7 @@ Audio volume manager with channels, levels, and mixer control
 
 ## Component contract
 
-- **Provides:** audio-volume, mixer-control, channel-management
+- **Provides:** `audio-volume`, `mixer-control`, `channel-management`
 - **Maturity:** Implemented
 - **Language:** rust
 
