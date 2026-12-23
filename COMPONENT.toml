@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Audio volume manager with channels, levels, and mixer control"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
