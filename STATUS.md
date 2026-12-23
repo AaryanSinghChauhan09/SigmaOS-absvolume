@@ -63,6 +63,22 @@ Architectural and reliability patterns inspired by mature open-source components
 2. Ensure complete keyboard-first navigation, high-contrast themes, and AT-SPI2 screen-reader coverage.
 3. Add headless Wayland/PipeWire integration tests for window/audio routing and latency bounds.
 
+### 4.3 Debian-Track Readiness (Debian/Mint-style stability)
+
+`sigmaos-absvolume` provides audio volume management used by Debian-track desktop/audio flows:
+
+- [ ] Signed `.deb` publish into `trixie-sigmaos` via `SigmaOS-pkgs-deb/scripts/publish-deb.sh` (maintainer GPG key `SIGMAOS_DEB_SIGN_KEY` from CI secrets).
+- [ ] Repo served over HTTPS at `SIGMAOS_DEB_REPO_URL`; referenced when building the Debian live image.
+- [ ] Installed-system verification on clean trixie: `apt install sigmaos-absvolume`; `piuparts` install/upgrade and `autopkgtest` smoke green in CI.
+- [ ] absvolume interoperates with Debian `alsa-utils`/PulseAudio/PipeWire volume stack on trixie.
+
+### 4.4 Maintenance & R&D (Debian-like stability)
+
+- Track Debian `alsa-utils`/PulseAudio/PipeWire stable releases and backport safe volume-management semantics compatible with SigmaOS identity.
+- Maintain a compatibility matrix: every absvolume command vs. Debian audio reference behavior, with exit-code fidelity notes.
+- Regression watch: run absvolume tests on every Debian point release in CI; record results in `wiki/Regression-matrix.md`.
+- Research: reproducible volume-state output for deterministic desktop/audio fixtures.
+
 <!-- sigmaos-whats-next:begin -->
 
 ## What's next
